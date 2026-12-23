@@ -70,8 +70,6 @@
   ul.pubs { margin: 0; padding: 0; list-style: none; }
   .pubs li { margin-bottom: 12px; line-height: 1.5; }
   .pub-title { font-weight: 700; }
-  #publications .pub-title a { color: inherit; }
-  .pub-venue { font-style: italic; }
 
   footer {
     margin-top: 56px;
@@ -146,7 +144,7 @@
   <!-- ============================================================
        PUBLICATIONS — 按时间倒序（新的在上）
        加一篇论文 = 复制一整段 <li>...</li> 再改文字
-       论文标题本身就是链接，指向 arXiv / 期刊 DOI
+       每条依次展示标题、作者、发表信息及论文链接
        ============================================================ -->
   <section id="publications" data-page-node-id="sriAwFHL9JH9lC5sZhFaYl">
     <h2 data-page-node-id="prAr3StBbnZrC6swuzx4LB">Publications</h2>
@@ -158,73 +156,59 @@
     <ol class="pubs" data-page-node-id="Eb2NJdcfohUAH5JwsJ1UaK">
 
       <li>
-        <div class="pub-title">
-          <a href="https://openreview.net/forum?id=LMosxcPHLj">Understanding Sparse Fine-Tuning: Lessons and Insights from a Unified Empirical Study</a>
-        </div>
-        <div class="pub-authors">
-          <strong>Zeyu Wu</strong>*, Junchao Wu*, Shudong Liu, Guanhua Chen, Yutong Yao, Xin Chen, Lidia S. Chao, Derek F. Wong&dagger;
-        </div>
-        <div class="pub-venue">
-          The Fifteenth International Conference on Learning Representations (ICLR) 2027.
-        </div>
+        <div class="pub-title">Understanding Sparse Fine-Tuning: Lessons and Insights from a Unified Empirical Study</div>
+        <div class="pub-authors"><strong>Zeyu Wu</strong>*, Junchao Wu*, Shudong Liu, Guanhua Chen, Yutong Yao, Xin Chen, Lidia S. Chao, Derek F. Wong&dagger;</div>
+        <div class="pub-venue"><em>The Fifteenth International Conference on Learning Representations (ICLR) 2027</em>. <a href="https://openreview.net/forum?id=LMosxcPHLj">[paper]</a></div>
       </li>
-
       <li data-page-node-id="EB3DohqgZggDZWOiaXvm1B">
-        <div class="pub-title">
-          <a href="https://arxiv.org/abs/2609.05913">Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models</a>
-        </div>
-        <div class="pub-authors">
-          <strong>Zeyu Wu</strong>*, Junchao Wu*, Shudong Liu, Runzhe Zhan, Xin Chen, Shu Yang, Yichao Du, Longyue Wang, Weihua Luo, Jinsong Su, Derek F. Wong&dagger;
-        </div>
-        <div class="pub-venue">Findings of the Empirical Methods in Natural Language Processing: EMNLP 2026.</div>
+        <div class="pub-title">Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models</div>
+        <div class="pub-authors"><strong>Zeyu Wu</strong>*, Junchao Wu*, Shudong Liu, Runzhe Zhan, Xin Chen, Shu Yang, Yichao Du, Longyue Wang, Weihua Luo, Jinsong Su, Derek F. Wong&dagger;</div>
+        <div class="pub-venue"><em>Findings of the Empirical Methods in Natural Language Processing: EMNLP 2026</em>. <a href="https://arxiv.org/abs/2609.05913">[paper]</a></div>
       </li>
-
-
       <li data-page-node-id="D5gOKKoCctDp5aGwGJvgXt">
-        <div class="pub-title"><a href="https://arxiv.org/abs/2603.13201">Neuron-Aware Data Selection in Instruction Tuning for Large Language Models</a></div>
+        <div class="pub-title">Neuron-Aware Data Selection in Instruction Tuning for Large Language Models</div>
         <div class="pub-authors">Xin Chen*, Junchao Wu*, Shu Yang, Runzhe Zhan, <strong>Zeyu Wu</strong>, Min Yang, Shujian Huang, Lidia S. Chao, Derek F. Wong&dagger;</div>
-        <div class="pub-venue">The Fourteenth International Conference on Learning Representations (ICLR) 2026.</div>
+        <div class="pub-venue"><em>The Fourteenth International Conference on Learning Representations (ICLR) 2026</em>. <a href="https://arxiv.org/abs/2603.13201">[paper]</a></div>
       </li>
       <li data-page-node-id="jTA5k4wGb1dJzshEaA5oeC">
-        <div class="pub-title"><a href="https://arxiv.org/abs/2609.19965">Before the Arrest: Benchmarking LLMs on Criminal Profiling from Incomplete Evidence</a></div>
+        <div class="pub-title">Before the Arrest: Benchmarking LLMs on Criminal Profiling from Incomplete Evidence</div>
         <div class="pub-authors">Yutong Yao, Cao Yanjie, Guanhua Chen, Yang Xu, Junchao Wu, <strong>Zeyu Wu</strong>, Lidia S. Chao, Derek F. Wong&dagger;</div>
-        <div class="pub-venue">Findings of the Empirical Methods in Natural Language Processing: EMNLP 2026.</div>
+        <div class="pub-venue"><em>Findings of the Empirical Methods in Natural Language Processing: EMNLP 2026</em>. <a href="https://arxiv.org/abs/2609.19965">[paper]</a></div>
       </li>
       <li data-page-node-id="xzeF9PCtxTdWhOVNmXyYAR">
-        <div class="pub-title"><a href="https://arxiv.org/abs/2605.15518">DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection</a></div>
+        <div class="pub-title">DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection</div>
         <div class="pub-authors">Junchao Wu, Yefeng Liu, Chenyu Zhu, Hao Zhang, <strong>Zeyu Wu</strong>, Tianqi Shi, Yichao Du, Longyue Wang, Weihua Luo, Jinsong Su, Derek F. Wong&dagger;</div>
-        <div class="pub-venue">Proceedings of the Association for Computational Linguistics: ACL 2026.</div>
+        <div class="pub-venue"><em>Proceedings of the Association for Computational Linguistics: ACL 2026</em>. <a href="https://arxiv.org/abs/2605.15518">[paper]</a></div>
+      </li>
+      <li data-page-node-id="v3EF5dQTHe3PcW6TTlpQzj">
+        <div class="pub-title">Incorporating Dataset-Level Semantic Priors into Large Language Models for Environmental Time-Series Forecasting: A Soil Moisture and Temperature Case Study</div>
+        <div class="pub-authors">Hang Yin, Lei Xu, <strong>Zeyu Wu</strong>, Gaoyang Song, Rana Muhammad Adnan Ikram, Xiaojiang Peng, Murtaza Hasan, Shahbaz Gul Hassan</div>
+        <div class="pub-venue"><em>Scientific Reports, 2026</em>. <a href="https://doi.org/10.1038/s41598-026-57634-8">[paper]</a></div>
       </li>
       <li data-page-node-id="e6FP2F4l6XIChZOCwzOJaf">
-        <div class="pub-title"><a href="https://arxiv.org/abs/2508.13152">RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns</a></div>
+        <div class="pub-title">RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns</div>
         <div class="pub-authors">Xin Chen*, Junchao Wu*, Shu Yang, Runzhe Zhan, <strong>Zeyu Wu</strong>, Ziyang Luo, Di Wang, Min Yang, Lidia S. Chao, Derek F. Wong&dagger;</div>
-        <div class="pub-venue">Transactions of the Association for Computational Linguistics (TACL) 2025.</div>
+        <div class="pub-venue"><em>Transactions of the Association for Computational Linguistics (TACL) 2025</em>. <a href="https://arxiv.org/abs/2508.13152">[paper]</a></div>
       </li>
       <li data-page-node-id="Jcgevq94eMAiaiTbfoEDTt">
-        <div class="pub-title"><a href="https://arxiv.org/abs/2502.12904">Fraud-R1: A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements</a></div>
+        <div class="pub-title">Fraud-R1: A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements</div>
         <div class="pub-authors">Shu Yang*, Shenzhe Zhu*, <strong>Zeyu Wu</strong>, Keyu Wang, Junchi Yao, Junchao Wu, Lijie Hu, Mengdi Li, Derek F. Wong, Di Wang&dagger;</div>
-        <div class="pub-venue">Findings of the Association for Computational Linguistics: ACL 2025.</div>
-      </li>
-
-      <li data-page-node-id="v3EF5dQTHe3PcW6TTlpQzj">
-        <div class="pub-title"><a href="https://doi.org/10.1038/s41598-026-57634-8">Incorporating Dataset-Level Semantic Priors into Large Language Models for Environmental Time-Series Forecasting: A Soil Moisture and Temperature Case Study</a></div>
-        <div class="pub-authors">Hang Yin, Lei Xu, <strong>Zeyu Wu</strong>, Gaoyang Song, Rana Muhammad Adnan Ikram, Xiaojiang Peng, Murtaza Hasan, Shahbaz Gul Hassan</div>
-        <div class="pub-venue">Scientific Reports, 2026.</div>
+        <div class="pub-venue"><em>Findings of the Association for Computational Linguistics: ACL 2025</em>. <a href="https://arxiv.org/abs/2502.12904">[paper]</a></div>
       </li>
       <li data-page-node-id="IZ0JLcttCLNCQv2mN8ZdaU">
-        <div class="pub-title"><a href="https://doi.org/10.3389/fpls.2024.1460654">A Multivariate Soil Temperature Interval Forecasting Method for Precision Regulation of Plant Growth Environment</a></div>
+        <div class="pub-title">A Multivariate Soil Temperature Interval Forecasting Method for Precision Regulation of Plant Growth Environment</div>
         <div class="pub-authors">Hang Yin*, <strong>Zeyu Wu</strong>*, Zurui Huang, Yiting Luo, Xiaohan Liu, Xiaojiang Peng, Qiang Li</div>
-        <div class="pub-venue">Frontiers in Plant Science, 15, 1460654, 2024.</div>
+        <div class="pub-venue"><em>Frontiers in Plant Science, 15, 1460654, 2024</em>. <a href="https://doi.org/10.3389/fpls.2024.1460654">[paper]</a></div>
       </li>
       <li data-page-node-id="0xZ69sEuBkxg1baq54zhMA">
-        <div class="pub-title"><a href="https://doi.org/10.3390/math11143247">A Hybrid Medium and Long-Term Relative Humidity Point and Interval Prediction Method for Intensive Poultry Farming</a></div>
+        <div class="pub-title">A Hybrid Medium and Long-Term Relative Humidity Point and Interval Prediction Method for Intensive Poultry Farming</div>
         <div class="pub-authors">Hang Yin&dagger;, <strong>Zeyu Wu</strong>, Junchao Wu, Junjie Jiang, Yalin Chen, Mingxuan Chen, Shixuan Luo, Lijun Gao&dagger;</div>
-        <div class="pub-venue">Mathematics, 11(14), 3247, 2023.</div>
+        <div class="pub-venue"><em>Mathematics, 11(14), 3247, 2023</em>. <a href="https://doi.org/10.3390/math11143247">[paper]</a></div>
       </li>
       <li data-page-node-id="PMSOfG2V3J1GgG1J9QeFwB">
-        <div class="pub-title"><a href="https://doi.org/10.3390/agriculture13061255">A Multistep Interval Prediction Method Combining Environmental Variables and Attention Mechanism for Egg Production Rate</a></div>
+        <div class="pub-title">A Multistep Interval Prediction Method Combining Environmental Variables and Attention Mechanism for Egg Production Rate</div>
         <div class="pub-authors">Hang Yin&dagger;, <strong>Zeyu Wu</strong>, Junchao Wu, Yalin Chen, Mingxuan Chen, Shixuan Luo, Lijun Gao, Shahbaz Gul Hassan&dagger;</div>
-        <div class="pub-venue">Agriculture, 13(6), 1255, 2023.</div>
+        <div class="pub-venue"><em>Agriculture, 13(6), 1255, 2023</em>. <a href="https://doi.org/10.3390/agriculture13061255">[paper]</a></div>
       </li>
     </ol>
   </section>
